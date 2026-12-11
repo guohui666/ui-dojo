@@ -66,8 +66,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1
       '@mastra/ai-sdk':
-        specifier: 1.12.1
-        version: 1.12.1(@mastra/core@1.86.0(@bufbuild/protobuf@2.11.0)(@opentelemetry/api@1.9.0)(ai@5.0.179(zod@4.3.6))(express@5.2.1)(rxjs@7.8.1)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6))(zod@4.3.6)
+        specifier: 1.12.3
+        version: 1.12.3(@mastra/core@1.86.0(@bufbuild/protobuf@2.11.0)(@opentelemetry/api@1.9.0)(ai@5.0.179(zod@4.3.6))(express@5.2.1)(rxjs@7.8.1)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6))(zod@4.3.6)
       '@mastra/client-js':
         specifier: 1.62.0
         version: 1.62.0(@bufbuild/protobuf@2.11.0)(@opentelemetry/api@1.9.0)(ai@5.0.179(zod@4.3.6))(express@5.2.1)(rxjs@7.8.1)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6)
@@ -1724,8 +1724,8 @@ packages:
     resolution: {integrity: sha512-qC72D4+CDdjGqJvkFMMEAtancHUQ7/d/tAiHf64z8MopFDmcrtbcJuerDtFceuAfQJ2pDSfCKCtbqoGBNnwg0w==}
     engines: {node: '>=8'}
 
-  '@mastra/ai-sdk@1.12.1':
-    resolution: {integrity: sha512-GQKwU5g8ggzbP05PcyjLG8TYyRidBw+zV5Uxyj1uQ7oOVp+SGy0VxipBq4zXj1fZDgkzdzC9ciGjDIqvWjwIZg==}
+  '@mastra/ai-sdk@1.12.3':
+    resolution: {integrity: sha512-JNYm1nUb2+k5/99U3FxbaSU7k6R1IlUPIMezUKlXehL+B3JioLYew5HsN6LPRvvJJT9E04Ny3Xfd5EoAQU9SEg==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       '@mastra/core': '>=1.83.0-0 <2.0.0-0'
@@ -8675,7 +8675,7 @@ snapshots:
     dependencies:
       '@lukeed/csprng': 1.1.0
 
-  '@mastra/ai-sdk@1.12.1(@mastra/core@1.86.0(@bufbuild/protobuf@2.11.0)(@opentelemetry/api@1.9.0)(ai@5.0.179(zod@4.3.6))(express@5.2.1)(rxjs@7.8.1)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6))(zod@4.3.6)':
+  '@mastra/ai-sdk@1.12.3(@mastra/core@1.86.0(@bufbuild/protobuf@2.11.0)(@opentelemetry/api@1.9.0)(ai@5.0.179(zod@4.3.6))(express@5.2.1)(rxjs@7.8.1)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6))(zod@4.3.6)':
     dependencies:
       '@mastra/core': 1.86.0(@bufbuild/protobuf@2.11.0)(@opentelemetry/api@1.9.0)(ai@5.0.179(zod@4.3.6))(express@5.2.1)(rxjs@7.8.1)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6)
       zod: 4.3.6

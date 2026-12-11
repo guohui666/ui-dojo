@@ -33,7 +33,7 @@
     "@json-render/core": "0.18.0",
     "@json-render/react": "0.18.0",
     "@lukeed/uuid": "^2.0.1",
-    "@mastra/ai-sdk": "1.12.1",
+    "@mastra/ai-sdk": "1.12.3",
     "@mastra/client-js": "1.62.0",
     "@mastra/core": "1.86.0",
     "@mastra/libsql": "1.32.0",
